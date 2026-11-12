@@ -1,6 +1,6 @@
 # Inchangwon Lecture Comic Profile
 
-Use this bundled office-comic cast and visual profile by default, including outside the original repository. A user-supplied cast or style overrides the relevant defaults. Read paths relative to the skill root, never the current working directory.
+Use the bundled characters as a selectable cast, including outside the original repository. A user-supplied cast or style overrides the relevant defaults. Read paths relative to the skill root, never the current working directory.
 
 ## Required reading and visual inspection
 
@@ -9,7 +9,7 @@ Read `references/characters.md`, `references/layout.md`, and `references/preferr
 For an explicit alternative style, `style-options.md` controls rendering and the style images to open; do not attach the v9 or preferred images as competing style references. Preserve the current cast and dialogue hierarchy. The visual/color defaults below apply to `dense-ink`.
 
 Before generation, actually open:
-- The CAST-00 current sheet in `assets/characters/` and the current sheet for each appearing supporting character, as named in `references/characters.md`.
+- The current identity sheet for every selected recurring character, as named in `references/characters.md`. CAST-00 is required only when that character appears.
 - Both images in `assets/layout/`: the FHD spread controls page geometry; the portrait source controls reaction and dialogue rhythm only.
 - `assets/style/skill-creation-comic-source-montage-v9-color-dialogue.png` and a relevant representative spread (01, 06, or 08) from that folder.
 - Relevant approved images in `assets/preferred/`, selected through `references/preferred-selections.md`; inspect all for a whole-deck consistency contract.
@@ -18,32 +18,26 @@ The v9 pages control ink density, lighting, dialogue integration and dramatic rh
 
 In the source lecture repository, read its current AGENTS.md and matching current reference indexes first; newer project rules and current sheets override this bundled snapshot. Outside it, all required defaults are included here. Do not search the original repository or output history to make this skill work.
 
-## Character contract
+## Character selection and identity contract
 
-### Protagonist, CAST-00
+When the user has not specified the cast and the story has multiple recurring people, select a mixed-gender cast with at least one woman in a substantial speaking role. Give her agency in the explanation, discovery, questions, decisions, or problem solving; do not add her only as background decoration. Select the woman as a protagonist, mentor, or active peer as fits the story, and do not automatically assign men the expert or leadership role. For example, CAST-07 can lead an investigation and CAST-09 can mentor; CAST-01 and CAST-03 are also available. These are options, not a fixed replacement pair. Choose different appropriate combinations across projects when context makes that practical; keep the selected cast consistent within one work.
 
-- Friendly, unpretentious Korean male office worker in his 30s.
-- Soft oval face, natural cheeks and jaw, realistically sized calm eyes, natural black fringe.
-- Light-blue or white shirt, navy slacks, employee badge.
-- Do not beautify him into a celebrity, romance-cover lead, sharp V-line hero, or muscular action character.
-- Use 5-head proportions for humorous failure, surprise, and discovery; use natural 7.4-head proportions for ordinary office, analysis, reporting, and mentoring scenes.
+User-specified characters, identities, existing continuity, and stories with only one person take precedence. Do not invent extra characters when they would conflict with the request. A user-based protagonist can remain CAST-00, while women participate meaningfully when the story permits.
 
-### Team-lead mentor, CAST-08
+CAST-00 is a friendly Korean male office worker in his 30s, with a soft oval face, black fringe, light-blue or white shirt, navy slacks, and badge. CAST-08 is a Korean male working team lead in his 40s, with short salt-and-pepper hair, a navy work jacket, white shirt, and badge. They are optional identities, not the mandatory protagonist and mentor. Refer to `characters.md` and the selected sheets for all identities and preserve the recorded approval status; never portray an unapproved sheet as approved.
 
-- Korean male working team lead or senior practitioner in his 40s, not an executive or CEO.
-- Salt-and-pepper swept-back short hair, broad calm face, navy casual work jacket, white shirt, employee badge.
-- Practical, warm, observant, and direct. Avoid authoritarian posing or luxury executive styling.
+Use 5-head proportions for humorous failure, surprise, or discovery, and natural 7.4-head proportions for ordinary work or mentoring. Maintain each selected character's face, age, silhouette, and outfit throughout the work; avoid glamour or executive styling when inappropriate.
 
 ## Dialogue hierarchy
 
 Choose speech level from the relationship, age and rank difference, familiarity, organizational culture, and the formality of the scene. No character has one absolute speech level for every conversation.
 
-- The team-lead mentor generally speaks down comfortably to the protagonist: natural 해체 or mildly mixed speech such as `그렇지`, `해봐`, `남겨봐`, `되는 거야`, `됐지?`, `이제 시작이야`. He may use questions and short guidance rather than commands. Do not make him insulting, contemptuous, threatening, or excessively authoritarian.
-- The protagonist uses natural everyday honorifics toward the older team-lead mentor: `그럼 뭘 남겨야 하죠?`, `이렇게 하면 될까요?`, `알겠습니다`, `해볼게요`, `맞나요?`. Perfect formal `-습니다` speech is not required in every balloon; ordinary `-요` and `-죠` forms are preferred.
+- When a senior team-lead mentor and junior protagonist are established, the mentor generally speaks comfortably to the junior: natural 해체 or mildly mixed speech such as `그렇지`, `해봐`, `남겨봐`, `되는 거야`, `됐지?`, `이제 시작이야`. They may use questions and short guidance rather than commands. Do not make him insulting, contemptuous, threatening, or excessively authoritarian.
+- In that established senior-junior relationship, the junior uses natural everyday honorifics toward the older mentor: `그럼 뭘 남겨야 하죠?`, `이렇게 하면 될까요?`, `알겠습니다`, `해볼게요`, `맞나요?`. Perfect formal `-습니다` speech is not required in every balloon; ordinary `-요` and `-죠` forms are preferred.
 - Do not generalize that mentor-junior pattern to every scene. With colleagues, the protagonist and the other person may use workplace honorifics, mixed polite speech, or comfortable casual speech according to their established relationship. Colleagues may absolutely speak politely to each other; equal rank does not imply banmal.
 - With a close colleague or a junior, casual speech is allowed only when the script or relationship supports it. Do not force banmal merely because the characters are peers, and do not force honorifics merely because the protagonist is speaking.
 - When the relationship is unspecified, use neutral workplace politeness as the safe default and keep both speakers' register mutually coherent.
-- Preserve the mentor-protagonist asymmetry when they speak to each other. In group presentations or formal meetings, raise the register as the situation requires without erasing role hierarchy.
+- Preserve established senior-junior speech levels when those characters speak to each other; do not assume a hierarchy for peers. In group presentations or formal meetings, raise the register as the situation requires without erasing role hierarchy.
 
 Example pair:
 

@@ -8,7 +8,9 @@ The outcome above and section 2 describe default `dense-ink` rendering. When `ro
 
 ## 1. Script and dialogue lock
 
-Before generating, prepare a panel ledger with:
+Before generating or editing artwork, follow the entrypoint's story approval gate: present the cast and page-by-page narrative, including reading order, cover and spread placement, essential dialogue, and transitions; wait for explicit approval. A proposal should let the user understand the story without seeing the artwork. Check that each question, example, reaction, and conclusion has the setup it needs, including across page and spread boundaries. Preserve user-approved story continuity when correcting generated mistakes.
+
+After approval, prepare a panel ledger with:
 
 - panel purpose and visual beat;
 - speaker and visible listener;
@@ -58,6 +60,13 @@ Include this in generation prompts:
 
 > Treat the 16:9 canvas as an open two-page comic spread. Finish the left page before reading the right page. Use horizontal and vertical 90-degree rectangular panels as the readable default, but avoid a monotonous uniform box grid. Vary panel scale and rhythm. Use diagonal panel edges for motivated dynamic moments. Speech bubbles and key characters, hands, props, or effects may selectively cross an internal panel border when useful, but must remain inside the same page. The vertical center gutter is an absolute hard boundary: no panel, person, body part, object, speech bubble, tail, effect line, shadow, or decoration may touch or cross it.
 
+### Opening and ending of the series
+
+- In the story proposal and ledger, explicitly identify the opening title and hook, then the final conclusion and its page and position. The first page or spread should clearly introduce the topic or situation as the start of the work.
+- In the final spread's generation prompt, specify that the final closing caption, statement, or concluding scene occupies the lower-right region of the right-hand page and is the last element in reading order. It must be integrated with the art and remain clear of the gutter. Lead up to it with the preceding panels, and do not put the definitive conclusion at the lower left of the spread while the right page still continues the story.
+- Give the final beat enough space and visual emphasis to feel conclusive; use wording and imagery appropriate to the approved story. Do not mechanically reuse a particular phrase or banner design.
+- Apply this to a complete comic, not an isolated excerpt or middle-page edit, unless the user directs otherwise. Preserve explicitly requested reading order and layout.
+
 ## 4. Integrated text contract
 
 Generate the art and all visible language together. This includes title lettering, speech balloons, captions, labels, diagram text, interface-like cards, and sound effects.
@@ -76,7 +85,7 @@ When a typo occurs, regenerate the whole spread when errors are systemic. For an
 
 ## 5. Character continuity
 
-Use the most current approved identity sheet for every recurring character. State `identity reference`, `supporting cast reference`, or `style reference` explicitly. Preserve face shape, hair silhouette, age, body type, outfit, badge, and role across panels and spreads.
+Select the cast under the profile’s mixed-gender default before writing the ledger. Give the woman meaningful dialogue and action in the ledger and generation prompts, and check her role and consistent appearance in the finished series. Use the current identity sheet for every selected recurring character while preserving its recorded approval status. State `identity reference`, `supporting cast reference`, or `style reference` explicitly. Preserve face shape, hair silhouette, age, body type, outfit, badge, and role across panels and spreads.
 
 Vary camera distance and expression without redesigning the cast. Supporting characters must not inherit the protagonist's face. Match posture to hierarchy: a mentor may lean in or point casually; a junior may listen, question, or confirm without becoming timid or childlike.
 
@@ -101,6 +110,7 @@ REFERENCES
 LAYOUT
 [Describe left-page panels, then right-page panels.]
 [Include the hard center-gutter paragraph.]
+[For the opening spread, specify the prominent title and opening hook; for the final spread, specify the last concluding beat at the lower right of the right-hand page.]
 
 EXACT INTEGRATED TEXT
 - Left panel 1, [speaker]: "[exact dialogue]"
@@ -122,7 +132,7 @@ Inspect every spread at full size and as a thumbnail.
 
 - Exact text: spelling, spacing, punctuation, speaker, and register are correct.
 - Integrated composition: balloons feel native to the art and tails point to the correct speaker.
-- Reading flow: the left page finishes before the right page; panel order is obvious.
+- Reading flow: the left page finishes before the right page; panel order is obvious. Across pages, each example and response has the necessary setup and follows the approved narrative.
 - Layout expressiveness: panel sizes vary, diagonals have a story reason, and selective internal frame-breaking adds emphasis without becoming a repeated gimmick.
 - Gutter: no contact or crossing at the center.
 - Density: match the selected style. Dense-ink uses meaningful environment detail; rough-anime uses quiet space and only necessary setting/evidence cues. Small panels add reaction or progression in either style.
@@ -131,5 +141,6 @@ Inspect every spread at full size and as a thumbnail.
 - Identity: face, hair, age, build, and clothing remain consistent.
 - Facts: every label, number, screen, and result comes from the supplied script or source.
 - Series rhythm: successive spreads vary composition while retaining the same visual contract.
+- Complete-work endpoints: the first page or spread clearly opens the story; the final conclusion is the last reading beat, in the lower right of the right-hand page, and is visually conclusive.
 
 If any item fails, regenerate before calling the spread complete.
