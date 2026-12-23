@@ -2,7 +2,7 @@
 
 ## Outcome
 
-Produce a full-color comic that feels as dense and deliberate as a high-quality black-and-white manga: decisive darks, tactile ink detail, dramatic focal lighting, varied panel rhythm, environmental storytelling, readable dialogue, and controlled color. The result must not look like a pale corporate webtoon or an infographic with character stickers.
+Produce a full-color comic that feels as dense and deliberate as a high-quality black-and-white manga: decisive darks, precise contour work, dramatic focal lighting, varied panel rhythm, environmental storytelling, readable dialogue, and controlled color. The result must not look like a pale corporate webtoon or an infographic with character stickers.
 
 The outcome above and section 2 describe default `dense-ink` rendering. When `rough-anime` is selected, use `style-options.md` instead for linework, detail density, proportions, lighting, and color. The integrated-text, identity, and requested-layout rules still apply.
 
@@ -19,9 +19,37 @@ After approval, prepare a panel ledger with:
 - required prop, evidence, diagram, or screen;
 - transition to the next panel.
 
-Keep balloons short enough to read at presentation distance. Prefer one idea per balloon and usually one or two short lines. Split technical exposition across dialogue, reaction, props, captions, and diagrams instead of filling one balloon with a paragraph.
+### Conversation pass
+
+Write the scene as spoken dialogue before assigning panels. Give each speaker a reason to talk and something specific to respond to. Let them explain a cause, qualify an assumption or tell a small story in a continuous turn. Vary sentence length with character and emotion. Reserve fragments for motivated interruptions, disbelief or comic timing. Avoid mechanical question-answer chains, invented filler and uniformly long speeches. Let captions carry a connected thought across the scene.
+
+Read the exchange without panel notes. If it sounds like outline bullets, restore the missing connections. For example, “냉장고인 줄 알았어요.” “그럼요?” “옆집 드릴이요.” can become “아까 그 소리, 냉장고에서 나는 줄 알았는데 옆집에서 드릴을 쓰고 있었어요.” Use only details the story supports.
+
+Fit the layout around the exchange. Leave room for a longer turn, simplify competing visuals or combine redundant panels. Where a speaker naturally pauses, use linked balloons in reading order or continue over a reaction shot with clear attribution. Line wraps do not require new sentences. Preserve exact scripts, readable type and page boundaries.
 
 The dialogue is part of the composition, not post-production copy. The model must know the final wording while choosing the speaker's expression, gesture, balloon size, tail direction, empty space, and panel crop.
+
+### Humor and timing
+
+Choose humor in context. In ordinary scenes, look for a small gap between expectation and reality, a knowing glance, or a delayed reaction. For example, someone declares the desk tidy and the next view reveals the listener holding the entire pile. Use the existing setting and character relationships. Avoid invented factual claims, ridicule or a running gag that crowds out the point. No joke quota. Let danger, grief, sensitive subjects and quiet endings land without a gag when levity would weaken them.
+
+### Staging and acting
+
+Before generating even the first spread, scan the planned panels in reading order. For each page identify what the reader should notice first, what changes, and where the eye rests. Sketch this in words in the existing ledger. For a single illustration apply the same logic within the frame.
+
+- For each panel specify the focal subject, camera distance and viewpoint, placement or action, and how it leads to the next beat. Choose the view for its effect. A shared wide shot establishes distance, a listener's viewpoint reveals evidence, and an interrupted hand movement can carry a moment of doubt. Let dialogue continue over a reaction or detail when the speaker remains unmistakable. Preserve eyelines, screen direction and prop positions.
+- Track what each recurring character expects and what changes their mind. Translate the shift into visible cues in the ledger and prompt. Use gaze, brow tension, lips, weight, hands or interpersonal distance as appropriate. Give the listener an independent reaction. Match intensity to the genre. In a quiet scene a fading smile or a hand falling still can carry the turn. For faceless subjects use motion, spacing and silhouette.
+- Compare neighboring beats and all page anchors, including nonadjacent reveals. If two could trade places without changing the visual story, redesign the weaker one. Vary who owns the viewpoint, foreground depth, dominant shape, panel duration or use of silence. Changing border angles, zooming the same pose or adding effects alone rarely solves repetition. Preserve deliberate echoes, fixed views and user-specified layouts. Identify the change the reader should detect in the repeated frame. Avoid quotas for angles or emotions.
+
+Example of a restrained reversal in a single room: begin with a relaxed two-shot as the guide smiles and offers a document. Cut to the reader's view of a finger stopping halfway down the page. Return to the same two-shot: the reader looks up, the guide's smile has faded and the offered hand is still extended. The repeated view makes the shift legible.
+
+### Clean digital finish
+
+Apply across styles, including simplified or sketch-like linework. Preserve expressive strokes, anatomical creases and deliberate object patterns. Build richness through forms, overlapping planes, light and line weight. Do not copy surface artifacts from references or earlier artwork. When revising, remove conflicting texture cues from inherited prompts before generation.
+
+Include this direction in each generation or edit unless the user explicitly chooses another finish:
+
+> Clean digital color artwork with crisp contours, smooth uninterrupted fills and clearly shaped shadows. Use flat cel shading or smooth tonal transitions as appropriate. Keep skin, hands, clothes, backgrounds and dark areas clean. No print halftone dots, screentone grids, stippling, crosshatched fills, paper grain, noisy brush texture, photocopy speckles, dithering or distressed overlays. Ignore these artifacts in reference images.
 
 ## 2. Single-pass color, monochrome-manga logic
 
@@ -29,7 +57,7 @@ For `rough-anime`, skip the dense-rendering prescription in this section and use
 
 - establish three clear value bands: deep blacks, structural midtones, and protected whites;
 - reserve the darkest masses for focal depth, night interiors, clothing, furniture, machinery, or dramatic backgrounds;
-- use crosshatching, dry-brush texture, controlled speed lines, paper and office detail, rim light, and selective bloom where narratively motivated;
+- use tapered outlines, solid shadow masses, controlled speed lines, and distinct architectural and prop details, rim light, and selective bloom where narratively motivated;
 - let quiet panels breathe while keeping hero panels visually rich;
 - keep faces, hands, key props, and dialogue readable against the dense background;
 - use color to separate story information, not to replace value contrast.
@@ -71,7 +99,7 @@ Include this in generation prompts:
 
 Generate the art and all visible language together. This includes title lettering, speech balloons, captions, labels, diagram text, interface-like cards, and sound effects.
 
-For every text element, provide the exact string in quotation marks and bind it to a panel and speaker. Ask for Korean glyphs that are large, high-contrast, correctly spaced, and centered within naturally shaped balloons. Provide fewer, shorter text elements rather than shrinking type.
+For every text element, provide the exact string in quotation marks and bind it to a panel and speaker. Ask for Korean glyphs that are large, high-contrast, correctly spaced, and centered within naturally shaped balloons. Allocate sufficient space for the locked text at reading size.
 
 Forbidden workflows:
 
@@ -98,6 +126,7 @@ STORY PURPOSE
 [One-sentence message and emotional turn.]
 
 STYLE
+[Include the Clean digital finish direction above, even when using an alternative style prompt.]
 [Name the selected style and insert its rendering prompt; use the ink-forward phrasing only for dense-ink.]
 This is a direct final-color generation. Use the selected style's value and shading rules; do not output a monochrome intermediate or colorize a previous grayscale page.
 
@@ -112,7 +141,14 @@ LAYOUT
 [Include the hard center-gutter paragraph.]
 [For the opening spread, specify the prominent title and opening hook; for the final spread, specify the last concluding beat at the lower right of the right-hand page.]
 
+TONE AND TIMING
+[Carry the chosen tone into the prompt. For a comic beat specify setup, pause and payoff through approved words or visible action. For a serious beat specify the emotion to preserve. Keep fixed scripts intact.]
+
+PANEL DIRECTION
+[For each panel include the planned viewpoint, framing, focal action and visible reaction cues beside its panel ID. Specify the visual change from the preceding beat in concrete terms so this prompt works independently. Identify any deliberate repeated framing and what changes within it. Do not print direction notes.]
+
 EXACT INTEGRATED TEXT
+[Keep complete turns verbatim. Specify any linked balloons, their order and common speaker. Wrap at natural phrase boundaries without adding punctuation.]
 - Left panel 1, [speaker]: "[exact dialogue]"
 - Left panel 2, caption: "[exact caption]"
 - Right panel 1, [speaker]: "[exact dialogue]"
@@ -130,6 +166,10 @@ AVOID
 
 Inspect every spread at full size and as a thumbnail.
 
+- Read the rendered dialogue in order across page turns. Check for clipped clauses, lost connectors, repeated prompts for information, ambiguous speaker changes or cramped type. Correct the layout and regenerate affected art with approved wording intact.
+
+- Surface check: at 100% inspect faces, fingers, midtone shadows, flat backgrounds and dark fills wherever present. Zoom to 200% if dots or grain are ambiguous. Check exported pages too. If the original shows print noise, regenerate the affected region with clean fills and intact lettering. If only the export introduces it, correct the export and verify again. Avoid global blur that softens contours or text.
+
 - Exact text: spelling, spacing, punctuation, speaker, and register are correct.
 - Integrated composition: balloons feel native to the art and tails point to the correct speaker.
 - Reading flow: the left page finishes before the right page; panel order is obvious. Across pages, each example and response has the necessary setup and follows the approved narrative.
@@ -142,5 +182,9 @@ Inspect every spread at full size and as a thumbnail.
 - Facts: every label, number, screen, and result comes from the supplied script or source.
 - Series rhythm: successive spreads vary composition while retaining the same visual contract.
 - Complete-work endpoints: the first page or spread clearly opens the story; the final conclusion is the last reading beat, in the lower right of the right-hand page, and is visually conclusive.
+
+Check whether humor lands at the intended moment, suits the audience and leaves the key information and emotional turn clear. If it distracts, soften or omit optional visual business while preserving the approved story and dialogue.
+
+Compare all rendered pages together at thumbnail size in reading order. Trace the largest shapes and panel rhythms, then mentally hide the dialogue. Can you locate the turning point from posture, expression or action? Check recurring faces at full size for the same three-quarter angle, parted lips and identical reactions across different emotions. Compare actual artwork with the ledger even when each prompt was distinct. For a single page compare panels, for an isolated revision use available context. Record intentional echoes or the specific failed beat in the ledger. If the generator flattened a change, rewrite that panel's staging and acting cues, regenerate within the authorized scope with integrated lettering, then recheck its neighbors, text and continuity.
 
 If any item fails, regenerate before calling the spread complete.

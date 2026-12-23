@@ -40,11 +40,27 @@ Use an available image-generation/editing tool that accepts reference images and
 
 Save the panel ledger, exact generation prompt and versioned final image in the user's output location (default `output/comic/<topic>/`). Never overwrite reference assets. Request 1920x1080 for default FHD spreads and verify actual dimensions; if the generator returns a different size, report it and obtain the requested canvas using supported image generation/editing. Do not assert FHD from the prompt alone. Inspect text and layout again after any correction. A request to create or update this skill does not itself require a paid sample-image generation.
 
+## Dialogue rhythm
+
+Apply the [conversation pass](references/visual-workflow.md#conversation-pass) before presenting the story and again after lettering. Write the actual exchange first, then fit panels to the voices. Preserve user-supplied wording and intentional pauses. No fixed line count per balloon.
+
+## Humor preference
+
+Default to light situational humor when it fits. Accept natural requests for no humor, subtle humor or stronger comedy without requiring an option selection. Explicit tone, audience, approved dialogue and scene purpose take priority. Reflect the intended tone in the story proposal. A serious work can stay entirely straight.
+
+## Clean digital finish
+
+Use the [clean finish rule](references/visual-workflow.md#clean-digital-finish) for all styles, character sheets, new art and revisions. Keep color fields clean even when references show print artifacts. Include the rule in each image prompt and check the result at native resolution. Only an explicit user request for a particular texture overrides this default.
+
+## Composition and acting
+
+For every style, plan the visual progression across the requested scope before rendering. Follow [the staging and acting pass](references/visual-workflow.md#staging-and-acting) in the ledger, individual generation prompts and final side-by-side review. Character sheets preserve identity while the scene determines pose and expression. For revisions, compare with available neighboring panels and preserve approved continuity.
+
 ## Workflow
 
-1. Prepare and present the characters and page-by-page story; wait for explicit user approval as described above. Then lock the message, exact dialogue, speaker, register, and reading order before image generation. Shorten wording only with the user's consent or when meaning is preserved and no exact wording was supplied.
+1. Prepare and present the characters and page-by-page story; wait for explicit user approval as described above. Then lock the message, exact dialogue, speaker, register, and reading order before image generation. Preserve locked wording when fitting the layout. Revise unapproved prose for voice and clarity before locking it.
 2. Design each 16:9 spread as two independent pages with a hard center gutter. Use rectangular panels as a readable baseline, not a rigid box grid: vary panel size, use motivated diagonals, and allow limited internal frame-breaking by a character, prop, effect, or balloon when it strengthens the scene. Give each page one dominant scene and supporting action, reaction, evidence, or detail panels. Vary the rhythm across spreads.
-3. Apply the selected rendering profile. For default `dense-ink`, use value-first planning, ink texture, environmental detail, and strong focal lighting. For `rough-anime`, use the sparse background, fine lines, and shallow cel shading in the style options. Keep story and dialogue readable in either style.
+3. Apply the selected rendering profile. For default `dense-ink`, use value-first planning, precise line weight, clean shadow shapes, environmental detail, and strong focal lighting. For `rough-anime`, use the sparse background, fine lines, and shallow cel shading in the style options. Keep story and dialogue readable in either style.
 4. Generate each spread directly as finished color artwork. Generate artwork, characters, speech balloons, exact dialogue, captions, labels, and sound effects together in the same image operation.
 5. Use character sheets as identity references and samples matching the selected rendering as style references. State each reference's role explicitly in the generation prompt.
 6. Inspect the actual output at full size. Check dialogue accuracy, speaker attribution, page order, gutter clearance, character identity, selected-style fidelity, and legibility. For a complete work, verify that the opening reads as a start and that the final conclusion lands at the lower right of the right-hand page after the rest of the story.
